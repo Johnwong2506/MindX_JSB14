@@ -1,0 +1,124 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: rgb(194, 249, 112);
+    color: rgb(0, 0, 0);
+    line-height: 1.6;
+}
+
+/* Thanh điều hướng */
+body::before {
+    content: "";
+    display: block;
+    height: 80px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #8c7e56;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+header img {
+    height: 60px;
+}
+
+header a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #fff;
+}
+
+/* Giới thiệu */
+.intro {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: rgb(194, 249, 112);
+}
+
+.intro p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-size: 18px;
+}
+
+.intro img {
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* --- Sản phẩm: DÙNG FLEXBOX --- */
+.products {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap; /* Cho phép tự xuống hàng khi nhỏ */
+    width: 90%;
+    margin: 40px auto;
+}
+
+.product {
+    flex: 1 1 300px; /* Mỗi thẻ chiếm tối thiểu 300px, co giãn đều */
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 250px;
+    height: auto;
+    border-radius: 10px;
+}
+
+h6 {
+    font-size: 20px;
+    color: #e5a100;
+    margin: 10px 0;
+}
+
+p {
+    margin: 10px 0;
+}
+
+.product p:last-child {
+    font-weight: bold;
+    color: #28a745;
+}
+
+/* Footer */
+footer {
+    background-color: #f7c948;
+    color: #333;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-weight: 500;
+}

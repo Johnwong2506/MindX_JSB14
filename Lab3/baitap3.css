@@ -1,0 +1,24 @@
+#hinhgame {
+  width: 100%;
+  height: 75%;
+}
+
+h1{
+     text-align: center;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+h2{
+     text-align: center;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.section {
+      background-color: white;
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: left;
+    }

@@ -1,0 +1,31 @@
+div{
+    /* đổi màu */
+    color: black; 
+    /* kích thước font chữ */
+    font-size: 35px;
+    /* loại  font chữ */
+    font-family: 'Times New Roman', Times, serif ;
+    /* màu nền */
+    background-color: pink ;
+    /* căn lề */
+    text-align: center;
+    /* thêm viền cho đoạn văn */
+    border: 5px solid white;
+    padding: 50px;
+    margin: 25px;
+    
+}
+
+h1{
+    /* đổi màu */
+    color: royalblue; 
+    /* kích thước font chữ */
+    font-size: 35px;
+    /* loại  font chữ */
+    font-family: arial ;
+    /* màu nền */
+    background-color: pink;
+    /* căn lề */
+    text-align: center;
+}
+

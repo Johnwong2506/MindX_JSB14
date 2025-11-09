@@ -1,0 +1,18 @@
+#bai{
+    position: fixed;
+    top: 0%;
+    right: 50%;
+    width: 100%;
+    height: 10%;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: brown;
+    background-size: cover;
+}
+
+#acc{
+    position:sticky;
+    left: 20%;
+    bottom: 20%;
+    background-color: seagreen;
+}

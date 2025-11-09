@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form action="/submit_form">
+    <div class="login">
+      <!-- Billing Address -->
+      <div class="leftcol">
+        <h3>Billing Address</h3>
+
+        <label for="fname">Full Name:</label>
+        <input type="text" id="fname" name="fname" placeholder="Enter Your Full Name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter Email Address" required>
+
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address" placeholder="Enter Address" required>
+
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city" placeholder="Enter City" required>
+
+        <label for="sta">State:</label>
+        <input type="text" id="sta" name="sta" placeholder="Enter State">
+
+        <label for="zip">Zip Code:</label>
+        <input type="number" id="zip" name="zip" placeholder="123456">
+      </div>
+
+      <!-- Payment Info -->
+      <div class="rightcol">
+        <h3>Payment</h3>
+
+        <label>Card Accepted:</label>
+        <div class="cards">
+          <img src="https://www.paypalobjects.com/webstatic/mktg/logo/pp_cc_mark_111x69.jpg" alt="paypal">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" alt="visa">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="mastercard">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/American_Express_logo.svg" alt="amex">
+        </div>
+
+        <label for="nameca">Name On Card:</label>
+        <input type="text" id="nameca" name="nameca" placeholder="Enter Card Name" required>
+
+        <label for="cadnum">Credit Card Number:</label>
+        <input type="text" id="cadnum" name="cadnum" placeholder="1111-2222-3333-4444" required>
+
+        <label for="mot">Exp Month:</label>
+        <select id="mot" name="mot" required>
+          <option value="">Choose Month</option>
+          <option value="01">01</option>
+          <option value="02">02</option>
+          <option value="03">03</option>
+          <option value="04">04</option>
+          <option value="05">05</option>
+          <option value="06">06</option>
+          <option value="07">07</option>
+          <option value="08">08</option>
+          <option value="09">09</option>
+          <option value="10">10</option>
+          <option value="11">11</option>
+          <option value="12">12</option>
+        </select>
+
+        <label for="yea">Exp Year:</label>
+        <select id="yea" name="yea" required>
+          <option value="">Choose Year</option>
+          <option value="2025">2025</option>
+          <option value="2026">2026</option>
+          <option value="2027">2027</option>
+          <option value="2028">2028</option>
+        </select>
+
+        <label for="CV">CVV:</label>
+        <input type="text" id="CV" name="CV" placeholder="1234" required>
+      </div>
+
+      <input id="sub" type="submit" value="Proceed To Checkout">
+    </div>
+  </form>
+</body>
+</html>
